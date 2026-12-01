@@ -69,38 +69,8 @@ header{
     padding: 2rem;
     display: flex;
 }
-#dark{
-    background-color: var(--grn);
-    border-radius: 50%;
-    font-family: 'Fredoka';
-    width: 70px;
-    font-size: 1.3rem;
-}
-#dark:hover{
-    background-color: var(--bl);
-    cursor: pointer;
-}
-.dark  {
-    background-color: var(--dkgrn);
-    color: var(--yt);
-}
-.keepColor{
-    color: black;
-}
-nav ul{
-    display: flex;
-}
-nav li{
-    display: inline;
-    padding: 1rem 2rem;
-    font-size: 2rem;
-    background-color: var(--grn);
-    margin: auto 2rem;
-    border-radius: 50px;
-}
-nav li:hover{
-    background-color: var(--bl);
-}
+
+
 h1{
     font-size: 3rem;
     margin: auto 1rem;
@@ -143,88 +113,33 @@ h2{
     float: right;
     margin: 2rem;
 }
-#shopping{
+#available{
     background-color: var(--dkgrn);
     margin: auto;
     
 }
-#shopping h2{
+#available h2{
     color: var(--yt);
 }
 
-#store {
+#display {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
 }
-#checkout h3{
-    margin: 1rem;
-    font-size: 1.25rem;
-}
-#shopping form{
-    width: 900px;
-}
-#shopping form div{
-    border-radius: 20px;
-    background-color: var(--yt);
-    max-width: 600px;
-    padding: 1rem;
-}
 
-#shopping img{
+
+#display img{
     max-width: 250px;
     border-radius: 20px;
 }
-#shopping fieldset{
-    display: grid;
-    grid-template-columns: auto auto auto;
-    gap: 0.5rem 1rem;
-    align-items: start;
-    max-width: 1280px;
-    margin: 1rem;
-}
-#checkout{
-    background-color: var(--yt);
-    max-width: 280px;
-    height: 750px;
-    display: flex;
-    flex-direction: column;
-    border-radius: 50px;
-}
-#checkout h3{
-    font-size: 2rem;
-}
-#checkout p{
-    line-height: 2rem;
-    margin: 1rem;
 
-}
-input[type="text"].error, input[type="email"].error, input[type="tel"].error, textarea.error{
-    border: 2px solid red;
-  }
-
-  #checkout #error{
-    line-height: normal;
-    color: red;
-    margin: 0 auto 1.5rem auto;
-  }
-#checkout button{
-    margin-top: auto;
-    margin-bottom: 1rem;
-    width: 100px;
-    margin-left: auto;
-    margin-right: auto;
-    background-color: var(--dkgrn);
-    color: var(--yt);
-    border-radius: 10px;
-}
-#checkout button:hover{
-    background-color: var(--bl);
-    color: var(--yt);
-    cursor: pointer;
-}
 .required{
     color: red;
+}
+#buttons{
+    width: 3rem;
+    background-color: var(--bl);
 }
 
 
@@ -234,7 +149,7 @@ input[type="text"].error, input[type="email"].error, input[type="tel"].error, te
     padding: 2rem;
     color: var(--dk-blue);
 }
-#contactForm h2 {
+#account h2 {
     text-align: center;
     margin-top: 4rem;
     font-size: 2rem;
@@ -246,44 +161,32 @@ input[type="text"].error, input[type="email"].error, input[type="tel"].error, te
     margin: 0 auto;
     font-size: 1.25rem;
 }
-#contactForm span, #contactForm div > p, #comment p {
+#account span, #account div > p{
     color: red;
     font-size: 1rem;
 }
-#contactForm form > div, #contactForm form > textarea{
+#account form > div{
     float: left;
     width: 310px;
 	margin: 16px auto;
     border-radius: 4px;
     font-size: 1.1rem;
 }
-#contactForm form > div input, #contactForm form > div label, #contactForm form > textarea{
+#account form > div input, #account form > div label{
 	display: block;
 	width: 340px;
     height: 30px;
 }
-#contactForm label{
+#account label{
     margin-top: 1rem;
 }
-input:invalid, select:invalid, textarea:invalid {
+input:invalid, select:invalid{
 	border: 2px solid red;
 }
-input:focus, select:focus, textarea:focus {
+input:focus, select:focus{
 	border: 2px solid var(--bl);
 }
 
-#comment {
-
-    width: 350px;
-    padding-bottom: 3rem;
-}
-#contactForm fieldset {
-    border-color: var(--bl);
-    margin: 1rem auto 0.5rem auto;
-    padding: 0;
-    display: flex;
-    float: right;
-}
 .hidden{
     visibility: hidden;
 }
@@ -291,10 +194,6 @@ p.hidden{
     display: none;
 }
 
-textarea#comments{
-    width: 345px;
-    height: 70px;
-}
 input[type="submit"] {
     width: 350px;
     height: 60px;
