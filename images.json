@@ -1,7 +1,7 @@
 [
     {
     "title": "Dance With the Ancestors",
-    "image": "https://github.com/jlbarn11/assets/blob/main/git414/candycornCupake.png?raw=true",
+    "image": "blob:https://staticsave.com/f9d14b87-5870-4269-87a4-b9e49392ce94",
     "alt": "Dance with the Ancestors",
     "price": "$15"
   },
@@ -13,13 +13,13 @@
   },
   {
     "title": "Fish Market",
-    "image": "https://github.com/jlbarn11/assets/blob/main/git414/candycornCupake.png?raw=true",
+    "image": "https://img.staticsave.com/imgassets/fishm.webp",
     "alt": "fish market",
     "price": "$35"
   },
   {
     "title": "Tempe Streetcar",
-    "image": "https://github.com/jlbarn11/assets/blob/main/git414/candycornCupake.png?raw=true",
+    "image": "https://wild-forest-982.linkyhost.page",
     "alt": "tempe streetcar",
     "price": "$20"
   },

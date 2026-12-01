@@ -48,7 +48,33 @@
            <section id="portfolio">
             <h2>Ray Bramlett's Portfolio</h2>
             <p>For commissions, please view these works for an idea of style that can be done.</p>
-            <div id="work"></div>
+            <div id="work" class="draggable">
+				<div>
+					<img src="https://assets.codepen.io/1351055/misty-forest.jpg" alt="" width="640" height="427">
+					<img src="https://assets.codepen.io/1351055/forest-river.jpg" alt="" width="640" height="427" class="hidden">
+					<img src="https://assets.codepen.io/1351055/forest-path.jpg" alt="" width="640" height="427" class="hidden">
+					<img src="https://assets.codepen.io/1351055/forest-lake.jpg" alt="" width="640" height="427" class="hidden">
+					<img src="https://assets.codepen.io/1351055/forest-canopy.jpg" alt="" width="640" height="427" class="hidden">
+					<img src="https://assets.codepen.io/1351055/forest-cabin.jpg" alt="" width="640" height="427" class="hidden">
+					<img src="https://assets.codepen.io/1351055/creepy-forest.jpg" alt="" width="640" height="427" class="hidden">
+				</div>
+				<div id="buttons">
+					<button id="prev" aria-label="Previous Slide">
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-player-skip-back">
+							<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+							<path d="M19.496 4.136l-12 7a1 1 0 0 0 0 1.728l12 7a1 1 0 0 0 1.504 -.864v-14a1 1 0 0 0 -1.504 -.864z" />
+							<path d="M4 4a1 1 0 0 1 .993 .883l.007 .117v14a1 1 0 0 1 -1.993 .117l-.007 -.117v-14a1 1 0 0 1 1 -1z" />
+						</svg>
+					</button>
+					<button id="next" aria-label="Next Slide">
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-player-skip-forward">
+							<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+							<path d="M3 5v14a1 1 0 0 0 1.504 .864l12 -7a1 1 0 0 0 0 -1.728l-12 -7a1 1 0 0 0 -1.504 .864z" />
+							<path d="M20 4a1 1 0 0 1 .993 .883l.007 .117v14a1 1 0 0 1 -1.993 .117l-.007 -.117v-14a1 1 0 0 1 1 -1z" />
+						</svg>
+					</button>
+				</div>
+            </div>
            </section>
             <section id="account">
                 <h2>Account Creation</h2>
@@ -74,6 +100,6 @@
             
         </main>
         <footer>
-            <p>Copyright &copy; 2025 - Ray Bramlett, Min Gao<br>For educational purposes only</p>
+            <p>Copyright &copy; 2026 - Ray Bramlett, Min Gao<br>For educational purposes only</p>
         </footer>
     </body>
