@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Min Gao">
+        <link href="styles.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="jquery-ui-1.14.2/jquery-ui.structure.css" src="stylesheet">
+        <link href="jquery-ui-1.14.2/jquery-ui.theme.css" src="stylesheet">
+
+        <script src="jquery-ui-1.14.2/external/jquery/jquery.js"></script>
+        <script src="jquery-ui-1.14.2/jquery-ui.js"></script>
+        <script src="script.js" async></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">  
+        <title>Ray Bramlett Art Gallery</title>
+    </head>
+    <body>
+        <header>
+            <h1><a href="#">Ray Bramlett Art Gallery</a></h1>
+            
+           
+            
+        </header>
+        <main>
+            <div class="tabs">
+                <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#available">For Sale</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#account">Contact</a></li>
+                    </ul>
+
+            <section id="about">
+                <h2>About Ray Bramlett</h2>
+                <img src="images/panda.png" alt="MyDogPanda.png">
+                <p>Ray Bramlett is an artist specializing in print, painting, digital works, and ceramics. Ray originates from Idyllwild, CA, where he graduated from a well-established boarding school called Idyllwild Arts Academy. The works shown have been made in the past 1-2 years, displaying works with concepts and themes of "Origin", "Creationism", and various works of fish and foxes.</p>
+                
+                
+            </section>
+            
+            <section id="available">
+                <h2>Available Works for Purchase</h2>
+                <div id="display">
+                    
+                </div>
+            </section>
+           <section id="portfolio">
+            <h2>Ray Bramlett's Portfolio</h2>
+            <p>For commissions, please view these works for an idea of style that can be done.</p>
+            <div id="work"></div>
+           </section>
+            <section id="account">
+                <h2>Account Creation</h2>
+                
+                <p id="cFP">Help us remember you!<br><span class="required">Required fields marked with a *</span></p>
+                    
+                <form id="contact" action="https://wp.zybooks.com/form-viewer.php" method="GET" target="_blank">
+                    <div>
+                        <label for="fName">Full Name<span class="required">*</span></label>
+                        <input type="text" name="fName" id="fName" required>
+                        <p class="hidden">Please enter a valid name.</p>
+                        <label for="email">Email Address<span class="required">*</span></label>
+                        <input type="email" name="email" id="email">
+                        <p class="hidden">Please enter a valid email address.</p>
+                        <label for="phone">Phone Number<span class="required">*</span></label>
+                        <input type="tel" name="phone" id="phone">
+                        <p class="hidden">Please enter a valid phone number.</p>
+			        </div>
+                    
+                </form>
+            </section>
+        </div>
+            
+        </main>
+        <footer>
+            <p>Copyright &copy; 2025 - Ray Bramlett, Min Gao<br>For educational purposes only</p>
+        </footer>
+    </body>
