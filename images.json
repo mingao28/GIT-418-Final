@@ -1,19 +1,19 @@
 [
     {
     "title": "Dance With the Ancestors",
-    "image": "blob:https://staticsave.com/f9d14b87-5870-4269-87a4-b9e49392ce94",
+    "image": "https://cdn.staticsave.com/imgassets/dancewthea.jpg",
     "alt": "Dance with the Ancestors",
     "price": "$15"
   },
   {
     "title": "VIli",
-    "image": "https://github.com/jlbarn11/assets/blob/main/git414/candycornCupake.png?raw=true",
+    "image": "https://cdn.staticsave.com/imgassets/nim.jpg",
     "alt": "vili",
     "price": "$35"
   },
   {
     "title": "Fish Market",
-    "image": "https://img.staticsave.com/imgassets/fishm.webp",
+    "image": "https://cdn.staticsave.com/imgassets/fishm.jpg",
     "alt": "fish market",
     "price": "$35"
   },
@@ -25,13 +25,13 @@
   },
   {
     "title": "My Dog Panda",
-    "image": "https://github.com/jlbarn11/assets/blob/main/git414/candycornCupake.png?raw=true",
+    "image": "https://cdn.staticsave.com/imgassets/panda.jpg",
     "alt": "mydogpanda",
     "price": "$5"
   },
   {
     "title": "Fox Fish",
-    "image": "https://github.com/jlbarn11/assets/blob/main/git414/candycornCupake.png?raw=true",
+    "image": "https://cdn.staticsave.com/imgassets/foxf.jpg",
     "alt": "fox fish",
     "price": "$15"
   }

@@ -49,11 +49,11 @@ table {
 }
 /* ROOT VARIABLES */
 :root {
-    --yt: #faf3dd;
-    --ltgrn: #c8d5b9;
-    --grn: #8fc0a9;
-    --bl: #68b0ab;
-    --dkgrn: #4a7c59;
+    --yt: #EFE8DD;
+    --ltgrn: #cfd5b9;
+    --grn: #FF5722;
+    --bl: #76ABAE;
+    --dkgrn: #303841;
     --fonts: 'Fredoka', sans-serif, Tahoma;
 }
 body{
@@ -80,15 +80,28 @@ h1 a{
     text-decoration: none;
     color: white;
 }
+
+.tabs ul{
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 1rem auto;
+    align-items: center;
+}
+
 li a{
     text-decoration: none;
     color: black;
-    
+    padding: 0.5rem 1rem;
+    background-color: var(--grn);
     
 }
 main{
     max-width: 1280px;
     margin: 0 auto;
+    min-height: 75vh;    
+    display: flex;
+    flex-direction: column;
 }
 #about{
     margin-bottom: 15rem;
@@ -107,6 +120,18 @@ h2{
     font-weight: bold;
     margin: 1rem 1rem;
 }
+h3{
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 1rem 1rem;
+    font-weight: bold;
+}
+h4{
+    text-align: center;
+    font-size: 1.25rem;
+    margin: 1rem 1rem;
+    font-weight: bold;
+}
 #about img{
     width: 500px;
     display: block;
@@ -114,18 +139,19 @@ h2{
     margin: 2rem;
 }
 #available{
-    background-color: var(--dkgrn);
-    margin: auto;
+    background-color: var(--ltgrn);
+    margin: 1rem auto;
+    max-width: 700px;
     
 }
-#available h2{
-    color: var(--yt);
-}
+
 
 #display {
+    margin: 0 auto;
+    margin-top: 2rem;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
 }
 
 
@@ -137,21 +163,17 @@ h2{
 .required{
     color: red;
 }
-#buttons{
-    width: 3rem;
-    background-color: var(--bl);
+#work div{
+    margin-top: 3rem;
 }
 
-
-#contactForm {
+#account {
     width: 710px;
     margin: 0 auto;
-    padding: 2rem;
     color: var(--dk-blue);
 }
 #account h2 {
     text-align: center;
-    margin-top: 4rem;
     font-size: 2rem;
     margin-bottom: .5rem;
 }
@@ -161,21 +183,28 @@ h2{
     margin: 0 auto;
     font-size: 1.25rem;
 }
-#account span, #account div > p{
+#account span, form p{
     color: red;
     font-size: 1rem;
 }
-#account form > div{
-    float: left;
-    width: 310px;
-	margin: 16px auto;
-    border-radius: 4px;
-    font-size: 1.1rem;
+#account form{
+    margin: 2rem auto;
+    width: 350px;
+    padding: 1rem;
+    background-color: var(--ltgrn);
+    border-radius: 20px;
 }
-#account form > div input, #account form > div label{
+#account form > div input{
 	display: block;
 	width: 340px;
     height: 30px;
+    margin: 0 auto;
+}
+#account form > div label{
+    display: block;
+	width: 340px;
+    height: 30px;
+    margin: 1rem auto 0 auto;
 }
 #account label{
     margin-top: 1rem;
@@ -186,13 +215,14 @@ input:invalid, select:invalid{
 input:focus, select:focus{
 	border: 2px solid var(--bl);
 }
+.error{
+    border: 2px solid red;
+}
 
 .hidden{
-    visibility: hidden;
-}
-p.hidden{
     display: none;
 }
+
 
 input[type="submit"] {
     width: 350px;
@@ -208,13 +238,28 @@ input[type="submit"]:hover{
     cursor: pointer;
     
 }
-
-
+#profile{
+    background-color: var(--yt);
+    margin: 0 auto;
+    padding-bottom: 2rem;
+}
+#profile p{
+    text-align: left;
+    padding-left: 2rem;
+}
+#profile p{
+    margin-bottom: 1rem;
+}
+#profile span{
+    font-weight: bold;
+    color: black;
+}
 footer{
     background-color: var(--dkgrn);
     color: var(--yt);
     height: 50px;
     padding: 3rem 1rem 2rem 1rem;
+    margin-top: auto;
 }
 footer p{
    line-height: 1rem;

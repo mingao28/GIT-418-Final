@@ -5,12 +5,15 @@
         <meta name="author" content="Min Gao">
         <link href="styles.css" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link href="jquery-ui-1.14.2/jquery-ui.structure.css" src="stylesheet">
-        <link href="jquery-ui-1.14.2/jquery-ui.theme.css" src="stylesheet">
-
+        <script src="
+        https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
+        "></script>
+        <link href="
+        https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
+        " rel="stylesheet">
         <script src="jquery-ui-1.14.2/external/jquery/jquery.js"></script>
         <script src="jquery-ui-1.14.2/jquery-ui.js"></script>
-        <script type="module" src="./script.js" defer></script>
+        <script src="./script.js" defer></script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">  
         <title>Ray Bramlett Art Gallery</title>
@@ -28,7 +31,7 @@
                         <li><a href="#about">About</a></li>
                         <li><a href="#available">For Sale</a></li>
                         <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#account">Contact</a></li>
+                        <li id="change"><a href="#account">Profile</a></li>
                     </ul>
 
             <section id="about">
@@ -41,6 +44,7 @@
             
             <section id="available">
                 <h2>Available Works for Purchase</h2>
+                <p>These works are available for purchase. Please contact for more information.</p>
                 <div id="display">
                     
                 </div>
@@ -48,28 +52,38 @@
            <section id="portfolio">
             <h2>Ray Bramlett's Portfolio</h2>
             <p>For commissions, please view these works for an idea of style that can be done.</p>
-            <div id="work" class="draggable">
-				<div>
-					<img src="https://assets.codepen.io/1351055/misty-forest.jpg" alt="" width="640" height="427">
-					<img src="https://assets.codepen.io/1351055/forest-river.jpg" alt="" width="640" height="427" class="hidden">
-					<img src="https://assets.codepen.io/1351055/forest-path.jpg" alt="" width="640" height="427" class="hidden">
-					<img src="https://assets.codepen.io/1351055/forest-lake.jpg" alt="" width="640" height="427" class="hidden">
-					<img src="https://assets.codepen.io/1351055/forest-canopy.jpg" alt="" width="640" height="427" class="hidden">
-					<img src="https://assets.codepen.io/1351055/forest-cabin.jpg" alt="" width="640" height="427" class="hidden">
-					<img src="https://assets.codepen.io/1351055/creepy-forest.jpg" alt="" width="640" height="427" class="hidden">
-				</div>
-				<div id="buttons">
-					<button id="prev" aria-label="Previous Slide"><</button>
-					<button id="next" aria-label="Next Slide">></button>
-				</div>
+            <div id="work">
+				<section class="splide" aria-label="Portfolio">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <li class="splide__slide"><img src="/images/Alright.png" alt="a fish" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Bus_Stop.png" alt="a bus stop" height="400"></li>
+                            <li class="splide__slide"><img src="/images/dancewthea.png" alt="Dance with the ancestors" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Festival.png" alt="Festival" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Fishes.png" alt="Fishes" height="400"></li>
+                            <li class="splide__slide"><img src="/images/fishm.png" alt="Fish Market" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Forest.png" alt="Forest" height="400"></li>
+                            <li class="splide__slide"><img src="/images/foxf.png" alt="Fox and Fish" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Howl.png" alt="Howl" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Landscape.png" alt="Landscape" height="400"></li>
+                            <li class="splide__slide"><img src="/images/nim.png" alt="Vili" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Sky.png" alt="Sky" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Star_Child.png" alt="Star Child" height="400"></li>
+                            <li class="splide__slide"><img src="/images/Quiet.png" alt="Quiet" height="400"></li>
+                            <li class="splide__slide"><img src="/images/panda.png" alt="Panda" height="400"></li>
+                            <li class="splide__slide"><img src="/images/streetcar.png" alt="Streetcar" height="400"></li>
+                        </ul>
+                    </div>
+                </section>
             </div>
            </section>
             <section id="account">
+                <div id="creation">
                 <h2>Account Creation</h2>
                 
                 <p id="cFP">Help us remember you!<br><span class="required">Required fields marked with a *</span></p>
                     
-                <form id="contact" action="https://wp.zybooks.com/form-viewer.php" method="GET" target="_blank">
+                <form id="accountForm" action="https://wp.zybooks.com/form-viewer.php" method="GET" target="_blank">
                     <div>
                         <label for="fName">Full Name<span class="required">*</span></label>
                         <input type="text" name="fName" id="fName" required>
@@ -81,8 +95,12 @@
                         <input type="tel" name="phone" id="phone">
                         <p class="hidden">Please enter a valid phone number.</p>
 			        </div>
-                    
+                    <input type="submit" value="Create Account">
                 </form>
+                </div>
+                <div id="profile" class="hidden">
+                    <h2>Profile</h2>
+                </div>
             </section>
         </div>
             
